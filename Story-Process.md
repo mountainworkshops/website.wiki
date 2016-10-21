@@ -1,7 +1,8 @@
 Story Process
 ::Global::
+
 Workshop Year
-Story Type :: Photo/Video/Data viz-blank
+Story Type : Photo/Video/Data viz-blank
 Participant
 Title
 
@@ -17,7 +18,9 @@ Version history
 view on site
 delete story
 
+
 ::Photo option selected::
+
 Image count (should this be automatically counted?)
 
 Image
@@ -29,7 +32,9 @@ Add another image
 
 Save / Save & Add Another / Delete
 
+
 :: Video Option Selected::
+
 Durration
 Vimeo ID
 timelapse check box
