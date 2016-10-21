@@ -1,4 +1,5 @@
 Story Process
+
 ::Global::
 
 Workshop Year
@@ -35,7 +36,7 @@ Save / Save & Add Another / Delete
 
 :: Video Option Selected::
 
-Durration
+Duration
 Vimeo ID
 timelapse check box
 Video caption
