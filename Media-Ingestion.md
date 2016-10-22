@@ -7,7 +7,8 @@ When a photographer returns from a shoot, they hand their camera's card to a lab
 Eventually, the images end up on Amazon S3, and a DB row is created in the Django backend. It looks something like this:
 ![Images](https://s3-us-west-2.amazonaws.com/mountain-wiki/bitbucket/Screen+Shot+2016-10-21+at+12.30.33+PM.png)
 More details:
-INGEST WORKFLOW (INITIAL DATABASE SETUP)
+INGEST WORKFLOW SUMMARY (INITIAL DATABASE SETUP)
+More detailed IT docs: [MWS 2016 IT Docs](https://drive.google.com/drive/folders/0B6RlSs0eisf6b19mbEhSUlpOaXM?usp=sharing)
 
 Together with writing coaches, create an assignment using Safari at the following web address 192.168.0.9
 
