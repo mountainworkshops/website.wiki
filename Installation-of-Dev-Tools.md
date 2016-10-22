@@ -12,7 +12,7 @@ wiki: https://github.com/mountainworkshops/website
 ### Install homebrew
 `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
-### Install gpg:
+### Install gpg
 `brew install gpg`
 
 ### Install rvm
@@ -28,4 +28,3 @@ wiki: https://github.com/mountainworkshops/website
 
 ### Install Docker
 https://docs.docker.com/docker-for-mac/
-
