@@ -7,6 +7,17 @@ wiki: https://github.com/mountainworkshops/website
 
     git clone https://shameel@bitbucket.org/mountain_workshops/mws-django.git
 
+## Back-End Tools
+
+### Install Docker
+https://docs.docker.com/docker-for-mac/
+
+### Get the Docker app up and running (multi-container)
+    cd ~/code/mws-django
+    docker-compose -f configs/docker-compose.local.yml up
+
+This will install ubuntu, MySQL, nginx, Python, Django... The entire environment. Go get a coffee.
+
 ## Front-end tools
 
 ### Install homebrew
@@ -23,8 +34,3 @@ wiki: https://github.com/mountainworkshops/website
     cd ~/code/mws-django
     compass compile
     compass watch
-
-## Back-End Tools
-
-### Install Docker
-https://docs.docker.com/docker-for-mac/
